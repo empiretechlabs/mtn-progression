@@ -28,6 +28,7 @@ lib/brand.ts
 public/
 next.config.ts
 package.json
+README.md
 tsconfig.json
 ```
 
